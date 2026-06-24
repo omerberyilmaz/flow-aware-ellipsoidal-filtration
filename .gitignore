@@ -1,0 +1,35 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+.env
+
+# Virtual environments
+tda-env/
+venv/
+.venv/
+env/
+
+# Data — don't commit large raw files
+data/raw/*.csv
+data/raw/*.npy
+data/raw/*.mat
+
+# macOS
+.DS_Store
+
+# Legacy / backup files
+shared/utils.py
+shared/utils_bak/
+
+# Old placeholder experiment dirs
+experiments/denoising/
+experiments/first_return_estimation/
+experiments/persistent_homology/
+
+# Computed caches
+experiments/03_accelerometer_denoising/cache/
