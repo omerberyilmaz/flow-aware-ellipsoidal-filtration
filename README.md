@@ -18,6 +18,7 @@ If you use this code, please cite the associated paper (see [CITATION.cff](CITAT
 | 3 | [Accelerometer Denoising](experiments/03_accelerometer_denoising/) | §5.2.3 | Denoising grids, persistence diagrams, time series |
 | 4 | [Recurrence Time Estimation](experiments/04_recurrence_time_estimation/) | §5.3 | MAE comparison across SNR levels and scales |
 | 5 | [Method Visualizations](experiments/05_visualizations/) | Ch. 4 | Ellipsoid intersection figures |
+| 6 | [Sampling Density](experiments/06_sampling_density/) | §5.2.1 | RMSE vs SNR for n = 250, 500, 750 samples |
 
 † Requires `ewtpy`: `pip install ewtpy`
 
@@ -48,6 +49,7 @@ jupyter notebook experiments/01_filtration_comparison/experiment.ipynb
 │   ├── 03_accelerometer_denoising/ — §5.2.3
 │   ├── 04_recurrence_time_estimation/ — §5.3
 │   └── 05_visualizations/          — Chapter 4 figures
+│   └── 06_sampling_density/        — §5.2.1 (sampling density)
 ├── shared/
 │   ├── filtrations/    — ellipsoidal, Vietoris–Rips, persistence
 │   ├── filters/        — topological and classical filters
